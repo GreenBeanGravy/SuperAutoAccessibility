@@ -6,23 +6,20 @@ SuperAutoAccessibility is a [MelonLoader](https://melonwiki.xyz/) mod that makes
 
 In the menus, the mod:
 
-- shows the game's menus to Windows as real controls through [UnityA11y](https://github.com/GreenBeanGravy/UnityA11y), so your screen reader reads them natively, with each control's position in its section
-- lets you move with the arrow keys, jump between sections with Tab or Page Up and Page Down, and back out with Escape
-- reads each button's description as soon as you reach it
-- makes the Pack Shop and its leaderboard, Achievements, Stats, News, the Versus Lobby, pickers and Settings usable
-- has a keyword dictionary of pets, food, toys, triggers, statuses and game mechanics, with search
+- shows the game's menus as a UIA tree with [UnityA11y](https://github.com/GreenBeanGravy/UnityA11y), so your screen reader sees and handles them natively
+- has a searchable keyword dictionary of pets, food, toys, triggers, statuses and game mechanics
 
-In a run, the mod:
+In a game, the mod:
 
 - lets you jump between the pet shop, the food shop, your team and the action buttons with one key each, and buy, sell, roll, freeze and end your turn from the keyboard
 - reads each pet and food line by line: stats, ability, tier and experience
-- speaks your gold, lives, turn, wins, the turn timer and snacks on request
+- can speak your gold, lives, turn, wins, the turn timer and snacks
 - narrates battles, and lets you pause, step through, fast forward or skip them
-- announces level-up rewards and "Choose one" screens, and opens the deck viewer and Last battle
+- announces level-up rewards and "Choose one" reward screens
 - reads the Versus scoreboard opponent by opponent and pet by pet
 - shows the upcoming bullies in Daily
 
-Press H anywhere for a list of every key on the screen you're on. A controller works everywhere the keyboard does.
+Press H anywhere for a list of every key on the screen you're on. Controllers are also fully supported!
 
 ## Installing
 
